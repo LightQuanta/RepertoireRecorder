@@ -6,13 +6,18 @@
   "scripts": {
     "dev": "vite",
     "build": "vue-tsc -b && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
   },
   "dependencies": {
     "vue": "^3.5.34"
   },
   "devDependencies": {
+    "@antfu/eslint-config": "^9.0.0",
     "@vitejs/plugin-vue": "^6.0.6",
+    "eslint": "^10.4.0",
+    "eslint-plugin-format": "^2.0.1",
     "typescript": "^6.0.3",
     "unocss": "^66.6.8",
     "vite": "^8.0.11",
